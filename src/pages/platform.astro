@@ -63,6 +63,10 @@ const principles = [
   jsonld={jsonld}
   css={['/site/v5/orvum-public.css', '/site/v5/orvum-public-2.css', '/site/css/pages.css']}
 >
+<Fragment slot="head"><style is:inline>
+  .atlas-intro { margin-block: 0.9rem 1rem; padding: 0.8rem 1rem; border-inline-start: 3px solid #fc5609; background: rgba(252, 86, 9, .09); border-radius: .45rem; color: #f3ece4; }
+  .atlas-intro strong { display: block; color: #ffba90; margin-block-end: .2rem; }
+</style></Fragment>
 <a class="skip" href="#main">Skip to content</a>
 <Nav current="/platform" />
 <main id="main">
@@ -70,6 +74,7 @@ const principles = [
   <div class="wrap">
     <p class="eyebrow"><span>Platform</span> In development</p>
     <h1 id="h1">The ORVUM platform</h1>
+    <p class="lead atlas-intro"><strong>Start with one module. No full migration required.</strong> Atlas is ORVUM’s intelligence core. It’s designed to work alongside your existing systems, so you can connect the modules you need and add more when you’re ready.</p>
     <p class="lead">ORVUM is an AI-native retail operating system in development, designed for retailers and the brands they work with. This page explains what it is designed to do, the principles behind it, and where development stands.</p>
   </div>
 </section>

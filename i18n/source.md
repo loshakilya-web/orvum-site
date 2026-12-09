@@ -1004,3 +1004,5 @@
   On orvum.com this opens the platform page (/platform). This preview stays on one page.
 - ab3c245578 [site/v5/app.js]
   On orvum.com this opens the privacy notice (/privacy).
+- ad19cc7dc4 [platform.html]
+  <strong>Start with one module. No full migration required.</strong> Atlas is ORVUM’s intelligence core. It’s designed to work alongside your existing systems, so you can connect the modules you need and add more when you’re ready.
